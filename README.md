@@ -91,7 +91,7 @@ ERC-20 tokens backed by a basket of other tokens. You can buy them, hold them, a
 - [CoinGecko API](https://docs.coingecko.com): prices, market caps, and coin categories.
 - [CoinMarketCap API](https://coinmarketcap.com/api/): prices, market caps, and global metrics.
 - [DefiLlama](https://defillama.com): TVL, stablecoins, and DeFi data.
-- [Reserve API](https://api.reserve.org): onchain index token compositions and prices.
+- [Reserve DTF SDK](https://www.npmjs.com/package/@reserve-protocol/dtf-sdk): onchain index token compositions and prices.
 
 ## Open datasets
 
